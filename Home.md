@@ -10,4 +10,6 @@ Interne link naar contactpagina
 
 [[Contact]]
 
+[[Portfolio]]
+
 [[Klik hier|Contact#Socials]]
